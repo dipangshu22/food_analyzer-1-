@@ -100,7 +100,9 @@ async def analyze_food_label(
             1. Is this food healthy or unhealthy for my goal?
             2. Key nutrients to watch out for
             3. How much (if any) can I consume per day?
-            4. Healthier alternatives
+            4. Healthier alternatives,
+            provide these points shortly in 80 words
+            
             """)
         ])
         diet_analysis = diet.content
